@@ -1,0 +1,5 @@
+Metric,Majority-class baseline,Logistic regression
+Accuracy,0.64,0.83
+Recall (diabetes=1),0.0,0.7083333333
+Precision (diabetes=1),0.0,0.796875
+F1 (diabetes=1),0.0,0.75
